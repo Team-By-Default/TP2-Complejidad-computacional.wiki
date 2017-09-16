@@ -23,13 +23,13 @@
 ### Obtener coeficiente del término K
 - [x] Sin recursividad ni programación dinámica
 - [ ] Recursivo
-- [ ] Programación dinámica
-- [ ] Programación dinámica sin memorización
+- [x] Programación dinámica (Top Down)
+- [x] Programación dinámica sin memorización (Bottom up)
 ### Obtener todos los coeficientes
 - [x] Sin recursividad ni programación dinámica
 - [ ] Recursivo
-- [ ] Programación dinámica
-- [ ] Programación dinámica sin memorización
+- [x] Programación dinámica (Top Down)
+- [x] Programación dinámica sin memorización (Bottom up)
 
 ## Análisis
 - [x] Complejidad computacional de métodos de polinomios
