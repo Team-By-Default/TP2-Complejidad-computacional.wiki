@@ -22,12 +22,12 @@
 - [ ] Comparación de velocidades
 ### Obtener coeficiente del término K
 - [x] Sin recursividad ni programación dinámica
-- [ ] Recursivo
+- [x] Recursivo
 - [x] Programación dinámica (Top Down)
 - [x] Programación dinámica sin memorización (Bottom up)
 ### Obtener todos los coeficientes
 - [x] Sin recursividad ni programación dinámica
-- [ ] Recursivo
+- [x] Recursivo
 - [x] Programación dinámica (Top Down)
 - [x] Programación dinámica sin memorización (Bottom up)
 
