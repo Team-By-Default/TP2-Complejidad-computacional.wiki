@@ -1,8 +1,8 @@
 # TP2-Complejidad-computacional
 
 ## Cosas que hay que corregir
-- [ ] Acomodar toda la cuestión de programación dinámica y MSucesivas (Ale)
-- [ ] Combinatoria recursiva (Ale y Vale)
+- [x] Acomodar toda la cuestión de programación dinámica y MSucesivas (Ale)
+- [x] Combinatoria recursiva (Ale y Vale)
 - [ ] Hacer pruebas con entrada y salida por archivos (Lara)
 - [ ] Hacer carpetas con In y Out esperado de las pruebas (Lara)
 - [ ] Acomodar documentación de las pruebas con tablita In y Out (Lara)
