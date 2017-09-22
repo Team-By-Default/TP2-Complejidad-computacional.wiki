@@ -6,10 +6,10 @@
 - [ ] Hacer pruebas con entrada y salida por archivos (Lara)
 - [ ] Hacer carpetas con In y Out esperado de las pruebas (Lara)
 - [ ] Acomodar documentación de las pruebas con tablita In y Out (Lara)
-- [ ] Test de velocidades: agregar grados (Vale)
+- [x] Test de velocidades: agregar grados (Vale)
 - [x] Test de velocidades: hacer gráficos lineales (Vale)
-- [ ] Corregir cálculos de complejidades (Hace falta que estén listos todos los métodos) (Dani)
-- [ ] (Opcional) Diseñar planilla de métricas (Dani)
+- [x] Corregir cálculos de complejidades (Hace falta que estén listos todos los métodos) (Dani)
+- [x] (Opcional) Diseñar planilla de métricas (Dani)
 - [ ] Conclusión y ponernos al día (Todos)
 
 ## Polinomios
